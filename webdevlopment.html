@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to Web Development</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="eyebrow">Frontend Basics</p>
+    <h1>Introduction to Web Development</h1>
+    <p class="intro">
+      Web development is the process of creating websites and web applications.
+      The three main technologies used on the frontend are HTML, CSS, and
+      JavaScript.
+    </p>
+  </header>
+
+  <main>
+    <section class="overview">
+      <article class="topic-card">
+        <span class="topic-label">HTML</span>
+        <h2>Structure</h2>
+        <p>
+          HTML stands for HyperText Markup Language. It creates the structure of
+          a webpage using elements such as headings, paragraphs, links, images,
+          lists, tables, and forms.
+        </p>
+        <pre><code>&lt;h1&gt;My Website&lt;/h1&gt;
+&lt;p&gt;Welcome to my page.&lt;/p&gt;</code></pre>
+      </article>
+
+      <article class="topic-card">
+        <span class="topic-label">CSS</span>
+        <h2>Style</h2>
+        <p>
+          CSS stands for Cascading Style Sheets. It controls the appearance of a
+          webpage, including colors, fonts, spacing, borders, layout, and
+          responsive design.
+        </p>
+        <pre><code>h1 {
+  color: navy;
+  font-size: 36px;
+}</code></pre>
+      </article>
+
+      <article class="topic-card">
+        <span class="topic-label">JS</span>
+        <h2>Behavior</h2>
+        <p>
+          JavaScript makes webpages interactive. It can respond to clicks,
+          validate forms, update content, create animations, and communicate
+          with servers.
+        </p>
+        <pre><code>button.addEventListener("click", showMessage);</code></pre>
+      </article>
+    </section>
+
+    <section class="summary">
+      <h2>Easy Way to Remember</h2>
+      <div class="memory-grid">
+        <p><strong>HTML</strong> builds the content.</p>
+        <p><strong>CSS</strong> designs the content.</p>
+        <p><strong>JavaScript</strong> controls the actions.</p>
+      </div>
+      <button id="demoButton" type="button">Try JavaScript</button>
+      <p id="demoMessage" class="demo-message"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
